@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BloxMinecraftLauncher — Официальный сайт</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="nav">
+        <a href="#" class="logo pixel"><div class="cube"></div><span>BLOX LAUNCHER</span></a>
+        <div class="links">
+            <a href="#features">Функции</a>
+            <a href="#security">Безопасность</a>
+            <a href="#source">Исходный код</a>
+            <a href="#specs">Требования</a>
+            <a href="https://t.me" target="_blank" class="tg-btn">Telegram</a>
+        </div>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="badge">Версия 2.0 • Windows 10 / 11 (x64)</div>
+    <h1 class="pixel">BLOX MINECRAFT LAUNCHER</h1>
+    <p>Быстрый пиратский лаунчер в классическом стиле с режимом максимального буста FPS (Potato Mode 4x4), загрузкой своих сборок и установкой скинов.</p>
+    <a href="BloxMinecraftLauncher.exe" download class="mc-btn pixel">СКАЧАТЬ ДЛЯ WINDOWS</a>
+    <div class="meta">
+        <span><i class="dot"></i>Файл: BloxMinecraftLauncher.exe</span>
+        <span><i class="dot"></i>Без рекламы и майнеров</span>
+        <span><i class="dot"></i>Открытый исходный код</span>
+    </div>
+</section>
+
+<section class="wrap" id="features">
+    <h2 class="title pixel">ВОЗМОЖНОСТИ ЛАУНЧЕРА</h2>
+    <p class="sub">Проект создан одним разработчиком с упором на высокий FPS и удобство.</p>
+    <div class="grid">
+        <div class="card"><h3>⚡ Potato Mode 4x4</h3><p>Автоматически сжимает текстуры блоков до 4x4 пикселей и отключает тяжёлые эффекты для максимального FPS.</p></div>
+        <div class="card"><h3>📦 Свои версии и сборки</h3><p>Загружай любые собственные сборки (.json + .jar) с модами Forge, Fabric или OptiFine во вкладке «Установки».</p></div>
+        <div class="card"><h3>🎛️ Гибкие настройки</h3><p>Выделение оперативной памяти (RAM), лимит FPS, настройка FOV, чувствительности мыши и аргументов JVM.</p></div>
+        <div class="card"><h3>👕 Установка скинов</h3><p>Загружай свой скин формата .png прямо в лаунчере с предпросмотром персонажа перед запуском игры.</p></div>
+        <div class="card"><h3>🌐 Игра без лицензии</h3><p>Выбирай любой никнейм и заходи на пиратские серверы или играй с друзьями по локальной сети.</p></div>
+        <div class="card"><h3>🛡️ Официальный движок</h3><p>Загрузка чистых ресурсов игры напрямую с серверов Mojang без сторонних модификаций.</p></div>
+    </div>
+</section>
+
+<section class="wrap" id="security">
+    <div class="trust">
+        <div>
+            <h2 class="pixel" style="font-size: 18px; color: #52b336;">ПРОВЕРЕНО И БЕЗОПАСНО</h2>
+            <ul>
+                <li><span class="chk">✓</span> Портативный запуск в один .exe файл без установки лишнего ПО.</li>
+                <li><span class="chk">✓</span> Не требует паролей от аккаунтов и не собирает личные данные.</li>
+                <li><span class="chk">✓</span> Прямая связь с автором и новости в Telegram: @Minecraftblox777.</li>
+            </ul>
+        </div>
+        <div class="tip">
+            <strong>💡 Подсказка по Windows SmartScreen:</strong>
+            Так как это независимый инди-лаунчер без дорогой подписи Microsoft, Windows при первом запуске может показать окно защиты.<br><br>
+            Нажмите <b>«Подробнее»</b> → <b>«Выполнить в любом случае»</b>.
+        </div>
+    </div>
+</section>
+
+<section class="wrap" id="source">
+    <h2 class="title pixel">ОТКРЫТЫЙ ИСХОДНЫЙ КОД</h2>
+    <p class="sub">Лаунчер написан на Python. Проверьте код или запустите его напрямую без .exe.</p>
+    <div class="code-bar">
+        <div class="code-tabs">
+            <button class="code-tab active" onclick="showCode('core', this)">core.py</button>
+            <button class="code-tab" onclick="showCode('launcher', this)">launcher.pyw</button>
+            <button class="code-tab" onclick="showCode('tabs', this)">tabs.py</button>
+        </div>
+        <button class="copy-btn" id="copy-btn" onclick="copyCurrent()">📋 Скопировать код</button>
+    </div>
+    <div class="code-box" id="code-view"></div>
+</section>
+
+<section class="wrap" id="specs">
+    <h2 class="title pixel">СИСТЕМНЫЕ ТРЕБОВАНИЯ</h2>
+    <p class="sub">Для запуска игры на ПК должна быть установлена Java (Java 8 для 1.12.2, Java 17/21 для 1.18+).</p>
+    <table>
+        <tr><th>Параметр</th><th>Минимальные (с Potato Mode)</th><th>Рекомендуемые</th></tr>
+        <tr><td>Операционная система</td><td>Windows 10 (64-bit)</td><td>Windows 10 / 11 (64-bit)</td></tr>
+        <tr><td>Оперативная память (RAM)</td><td>2 ГБ (выделить 1024 МБ)</td><td>4–8 ГБ (выделить 3072–4096 МБ)</td></tr>
+        <tr><td>Видеокарта</td><td>Встроенная (OpenGL 3.2)</td><td>Дискретная (GTX / Radeon)</td></tr>
+    </table>
+</section>
+
+<footer>
+    <div class="pixel" style="color: #fff; font-size: 13px;">BLOX MINECRAFT LAUNCHER</div>
+    <p style="margin-top: 8px;">Неофициальный продукт. Не одобрено Mojang или Microsoft и не связано с ними.</p>
+    <a href="https://t.me" target="_blank">📢 Официальный Telegram: @Minecraftblox777</a>
+</footer>
+
+<script src="code_data.js"></script>
+<script>
+let curKey = 'core';
+function showCode(k, btn) {
+    curKey = k;
+    document.querySelectorAll('.code-tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('code-view').textContent = CODES[k];
+}
+function copyCurrent() {
+    navigator.clipboard.writeText(CODES[curKey]);
+    const b = document.getElementById('copy-btn');
+    b.textContent = '✓ Скопировано!';
+    setTimeout(() => b.textContent = '📋 Скопировать код', 1500);
+}
+showCode('core', document.querySelector('.code-tab'));
+</script>
+</body>
+</html>
